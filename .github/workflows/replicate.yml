@@ -1,0 +1,25 @@
+name: Verify End-to-End Replication
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  replicate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install Python dependencies
+        run: pip install -r requirements.txt
+      - name: Execute master replication pipeline
+        run: python code/00_master.py
+      - name: Verify generated outputs exist
+        run: |
+          test -f output/tables/table1_summary_stats.tex
+          test -f output/tables/table2_main_results.tex
+          test -f output/tables/replication_receipt.json
