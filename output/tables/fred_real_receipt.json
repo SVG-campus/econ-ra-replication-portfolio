@@ -1,0 +1,15 @@
+{
+  "data_source": "Public FRED CSVs (Real U.S. Federal Reserve / DOL observations — C2)",
+  "base_cpi_year": 2024,
+  "n_state_series_loaded": 14,
+  "year_range": [2000, 2026],
+  "fed_real_mw_2009": 10.6,
+  "fed_real_mw_latest": 6.83,
+  "fed_real_erosion_pct": -35.5,
+  "share_states_above_fed_latest_pct": 53.8,
+  "p90_real_mw_latest": 14.92,
+  "median_real_mw_latest": 10.37,
+  "max_real_mw_latest": 16.02,
+  "real_ahe_latest": null,
+  "unrate_latest_pct": 4.21
+}
