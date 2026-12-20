@@ -1,0 +1,11 @@
+{
+  "data_source": "REAL Opportunity Insights tract_outcomes_simple.csv (Chetty et al.)",
+  "n_raw_tracts": 73278,
+  "n_clean_tracts": 72007,
+  "precision_weighted_mean_kfr": 0.3918,
+  "raw_std_kfr": 0.0713,
+  "signal_tau_kfr": 0.0654,
+  "avg_shrinkage_B": 0.1319,
+  "white_minus_black_p25_rank_gap": 0.1022,
+  "n_bw_tracts": 31000
+}

@@ -1,0 +1,14 @@
+\begin{table}[htbp]\centering
+\caption{REAL IPUMS CPS ASEC (2014--2025) $\times$ FRED State Minimum-Wage DiD (C2/C3)}
+\label{tab:ipums_real}
+\begin{tabular}{lcccc}
+\hline\hline
+Sample / Estimator & Est. ($\Delta$ Log Wage) & SE (Clustered) & $p$-value & Diag / $N$ \\
+\hline
+HS or Less — Weighted TWFE DiD & +0.0081 & (0.0149) & 0.5871 & 66,418 workers \\
+HS or Less — Cohort-Aligned DiD & +0.0323 & — & — & Max pre $|t|$=1.24 \\
+College+ (Placebo) — Weighted TWFE & +0.0024 & (0.0126) & 0.8457 & 74,190 workers \\
+\hline\hline
+\end{tabular}
+\begin{flushleft}\footnotesize Source: Real IPUMS CPS ASEC (2014--2025; income years 2013--2024; raw N=2,036,923, cleaned matched N=195,299) merged to FRED CPIAUCSL \& 14 state min-wage series (7 treated, 7 never-raised controls). State-clustered SEs; ASECWT weighted. Raw microdata NOT redistributed per IPUMS license.\end{flushleft}
+\end{table}

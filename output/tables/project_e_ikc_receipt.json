@@ -1,0 +1,5 @@
+{
+  "model": "Stylized ARS (2024 JPE) Intertemporal Keynesian Cross (C1 math demo)",
+  "balanced_budget": {"dY_t0": 1.0, "cumulative_multiplier": 1.0, "banach_res": 9.1e-11},
+  "deficit_financed_delayed_tax": {"dY_t0": 1.7241, "cumulative_multiplier": 6.819, "banach_res": 6.1e-11}
+}

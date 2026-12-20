@@ -1,0 +1,18 @@
+{
+  "data_source": "REAL IPUMS CPS ASEC (2014-2025, earn_year 2013-2024) x REAL FRED CPIAUCSL & STTMINWG*",
+  "raw_cps_rows": 2036923,
+  "cleaned_matched_workers": 195299,
+  "matched_states_total": 14,
+  "treated_states": 7,
+  "clean_control_states": 7,
+  "low_educ_twfe_did": 0.0081,
+  "low_educ_twfe_se": 0.01491,
+  "low_educ_twfe_p": 0.58707,
+  "low_educ_cs_aligned_did": 0.03227,
+  "low_educ_max_pre_trend_t": 1.245,
+  "low_educ_n_workers": 66418,
+  "college_placebo_twfe_did": 0.00245,
+  "college_placebo_twfe_se": 0.01256,
+  "college_placebo_twfe_p": 0.84565,
+  "college_placebo_n_workers": 74190
+}
