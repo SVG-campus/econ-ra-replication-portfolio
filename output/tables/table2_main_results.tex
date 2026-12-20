@@ -1,0 +1,15 @@
+\begin{table}[htbp]\centering
+\caption{Main Econometric Estimates: Staggered DiD and 2SLS (Synthetic C1 Demo)}
+\label{tab:main}
+\begin{tabular}{lcccc}
+\hline\hline
+Specification & Estimate & SE & Key Diagnostic & True DGP \\
+\hline
+Naive TWFE DiD (State+Year FE) & 0.0697 & (0.0031) & p=0.0000 & $\sim$0.072 \\
+Cohort-Aligned DiD (Never-Treated) & 0.0716 & (0.0047) & Max pre $|t|$=1.18 & $\sim$0.072 \\
+Naive OLS (Training $D$, 2024) & 0.1240 & (0.0089) & Biased (ability) & 0.090 \\
+2SLS / IV ($Z \to D$, 2024) & 0.0620 & (0.0203) & First-stage F=1355.2 & 0.090 \\
+\hline\hline
+\end{tabular}
+\begin{flushleft}\footnotesize Note: State-clustered SEs for TWFE; 120-draw state-cluster bootstrap SEs for Cohort-Aligned DiD; HC1 robust SEs for 2024 OLS/2SLS. Verify $tF$ valid inference per Lee, McCrary, Moreira, \& Porter (2022, \textit{AER}). Synthetic C1 demonstration data.\end{flushleft}
+\end{table}

@@ -1,0 +1,23 @@
+{
+  "twfe_att": 0.06972,
+  "twfe_se": 0.00306,
+  "cs_aligned_att": 0.07156,
+  "cs_aligned_se": 0.00466,
+  "max_pre_trend_abs_t": 1.179,
+  "pre_trend_pass_alpha_05": true,
+  "ols_naive_2024": 0.12403,
+  "iv_2sls_2024": 0.06204,
+  "iv_2sls_se_2024": 0.02026,
+  "first_stage_F": 1355.15,
+  "event_study_coefs": {
+    "-4": 0.00668,
+    "-3": -0.00235,
+    "-2": -1e-05,
+    "-1": 0.0,
+    "0": 0.05908,
+    "1": 0.07128,
+    "2": 0.07153,
+    "3": 0.09073
+  },
+  "figure_created": true
+}

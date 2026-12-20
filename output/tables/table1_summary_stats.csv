@@ -1,0 +1,6 @@
+variable,never_treated_mean,never_treated_sd,ever_treated_mean,ever_treated_sd,diff_mean
+Real Hourly Wage (2014 USD),34.29,11.334,33.453,11.154,-0.837
+Log Real Wage,3.485,0.314,3.458,0.322,-0.027
+Years of Education,14.092,2.19,14.026,2.113,-0.066
+Share Female,0.49,0.5,0.491,0.5,0.001
+Training Indicator (D),0.386,0.487,0.387,0.487,0.001

@@ -1,0 +1,17 @@
+{
+  "n_raw": 44000,
+  "n_missing_wage_dropped": 66,
+  "n_clean": 43934,
+  "n_states": 50,
+  "years": [
+    2014,
+    2024
+  ],
+  "cohorts": {
+    "0": 20,
+    "2018": 10,
+    "2020": 10,
+    "2022": 10
+  },
+  "assertions_passed": true
+}
